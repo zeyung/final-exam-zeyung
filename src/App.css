@@ -1,18 +1,29 @@
-/*
- * UC Berkeley Study Resources Hub - Component Styles
- * INFO 153A Final Exam
- *
- * TODO: Implement the component styles from the "Visual Design Requirements"
- * section of README.md.
- */
-
-/* ========== APP CONTAINER ========== */
-.App {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-main {
-  flex: 1;
-}
+header, .btn, .topics span { background: var(--berkeley-blue); color: white; }
+nav { display: flex; align-items: center; gap: 1rem; min-height: 76px; }
+nav a { padding: .4rem 1rem; color: white; border-radius: 4px; }
+nav .active { color: var(--berkeley-blue); background: var(--california-gold); }
+nav .brand { margin-right: auto; padding-left: 0; color: var(--california-gold); font-size: 1.6rem; font-weight: bold; }
+main.container { padding-block: 3rem; }
+.hero, .cta, .intro, .feature, .loading, .error { text-align: center; }
+.hero { padding: 3rem 0; }
+.reading { max-width: 840px; margin: 0 auto; }
+.reading h2 { margin-top: 2.5rem; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.card, .feature, .cta, .error { padding: 1.5rem; border-radius: 10px; }
+.feature, .facts, .tags span { background: var(--light-gray); }
+.cta { background: linear-gradient(120deg, #003262, #46535e); color: white; margin-top: 2.5rem; padding: 2.5rem; }
+.cta h2 { color: white; margin-top: 0; }
+.btn { display: inline-block; padding: .75rem 1.3rem; border-radius: 6px; }
+.card { display: flex; flex-direction: column; border: 1px solid var(--medium-gray); }
+.tags, .topics, .facts, footer { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.tags span, .topics span { font-size: .85rem; padding: .3rem .75rem; border-radius: 4px; }
+.excerpt { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; margin-top: 1rem; }
+footer { margin-top: auto; border-top: 1px solid var(--medium-gray); padding-top: .8rem; justify-content: space-between; }
+.intro, .facts { margin: 1.5rem 0; }
+.facts { justify-content: space-around; padding: 1rem; }
+.detail { margin-top: 1.5rem; }
+.error { margin: 3rem auto; max-width: 600px; background: #fff0f0; color: #a00; border: 1px solid; }
+.loading i { display: block; width: 32px; height: 32px; border: 4px solid #ddd; border-top-color: #003262; border-radius: 50%; margin: 2rem auto 1rem; animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (max-width: 800px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) { .grid { grid-template-columns: 1fr; } nav { gap: .2rem; } nav a { padding-inline: .5rem; } }

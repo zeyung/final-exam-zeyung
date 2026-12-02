@@ -1,14 +1,21 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import Home from './pages/Home'
+import Resources from './pages/Resources'
+import ResourceDetail from './pages/ResourceDetail'
+import NotFound from './pages/NotFound'
 import './App.css'
 
-// TODO: Build the app (see README: Requirements)
-
-function App() {
-  return (
-    <div className="App">
-      <h1>UC Berkeley Study Resources Hub</h1>
-      <p>INFO 153A Take-Home Final Exam</p>
-    </div>
-  )
+export default function App() {
+  return <BrowserRouter>
+    <Navbar />
+    <main className="container">
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/resources" element={<Resources />} />
+        <Route path="/resources/:id" element={<ResourceDetail />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </main>
+  </BrowserRouter>
 }
-
-export default App

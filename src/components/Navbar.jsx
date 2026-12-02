@@ -1,11 +1,9 @@
-// TODO: Implement the navigation bar (see README: Navigation Bar)
+import { NavLink, Link } from 'react-router-dom'
 
-function Navbar() {
-  return (
-    <nav className="navbar">
-      <h2>Study Hub</h2>
-    </nav>
-  )
+export default function Navbar() {
+  return <header><nav className="container">
+    <Link to="/" className="brand">Study Hub</Link>
+    <NavLink end to="/">Home</NavLink>
+    <NavLink to="/resources">Resources</NavLink>
+  </nav></header>
 }
-
-export default Navbar

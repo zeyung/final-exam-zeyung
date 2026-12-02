@@ -1,11 +1,5 @@
-// TODO: Build the 404 page (see README: Requirements)
+import { Link } from 'react-router-dom'
 
-function NotFound() {
-  return (
-    <div className="not-found">
-      <h1>404 - Page Not Found</h1>
-    </div>
-  )
+export default function NotFound() {
+  return <section className="hero"><h1>404 - Page Not Found</h1><p>This page could not be found.</p><Link className="btn" to="/">Return Home</Link></section>
 }
-
-export default NotFound
