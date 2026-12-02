@@ -1,0 +1,18 @@
+/*
+ * UC Berkeley Study Resources Hub - Component Styles
+ * INFO 153A Final Exam
+ *
+ * TODO: Implement the component styles from the "Visual Design Requirements"
+ * section of README.md.
+ */
+
+/* ========== APP CONTAINER ========== */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
